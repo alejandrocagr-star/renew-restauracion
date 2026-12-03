@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Renew | Compliance Restauración</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+
+    <style>
+        .brand-name {
+            color: #ffffff;
+            font-size: clamp(26px, 4vw, 42px);
+            font-weight: 800;
+            letter-spacing: 5px;
+            border-bottom: 4px solid #f4c400;
+            padding-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+
+        <div class="brand-name">RENEW</div>
+
+        <div class="header-text">
+            FORMACIÓN COMPLIANCE 2026
+        </div>
+
+    </header>
+
+    <main class="container">
+
+        <section id="start-screen" class="panel portada">
+
+            <span class="etiqueta">RETO COMPLIANCE</span>
+
+            <h1>Restauración</h1>
+
+            <h2>¿Estás preparado para el reto?</h2>
+
+            <p>
+                Pon a prueba tus conocimientos sobre Compliance
+                mediante situaciones relacionadas con las compras,
+                proveedores, seguridad alimentaria, conflictos de
+                interés y protección de datos.
+            </p>
+
+            <div class="estadisticas">
+
+                <div>
+                    <strong>8</strong>
+                    <span>Casos prácticos</span>
+                </div>
+
+                <div>
+                    <strong>4</strong>
+                    <span>Opciones por caso</span>
+                </div>
+
+                <div>
+                    <strong>800</strong>
+                    <span>Puntos posibles</span>
+                </div>
+
+            </div>
+
+            <button id="start-btn" class="primary-btn">
+                COMENZAR RETO →
+            </button>
+
+        </section>
+
+        <section id="quiz-screen" class="panel hidden">
+
+            <div class="quiz-top">
+                <span id="case-number"></span>
+                <span id="score">0 puntos</span>
+            </div>
+
+            <div class="progress-track">
+                <div id="progress-bar"></div>
+            </div>
+
+            <h2 id="case-title"></h2>
+
+            <div id="question" class="question"></div>
+
+            <div id="answers" class="answers"></div>
+
+            <div id="feedback" class="feedback hidden"
+                 aria-live="polite">
+            </div>
+
+            <button id="next-btn" class="primary-btn hidden">
+                SIGUIENTE CASO →
+            </button>
+
+        </section>
+
+        <section id="result-screen" class="panel portada hidden">
+
+            <span class="etiqueta">RETO FINALIZADO</span>
+
+            <div class="trofeo">🏆</div>
+
+            <h1>¡Reto completado!</h1>
+
+            <h2 id="result-message"></h2>
+
+            <div id="final-score" class="final-score"></div>
+
+            <p id="final-correct"></p>
+
+            <div id="result-summary"></div>
+
+            <button id="restart-btn" class="primary-btn">
+                VOLVER A JUGAR
+            </button>
+
+        </section>
+
+    </main>
+
+    <footer>
+        Renew · Compliance · Restauración · 2026
+    </footer>
+
+</body>
+</html>
